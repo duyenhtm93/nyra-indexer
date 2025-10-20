@@ -1,0 +1,55 @@
+type LendingHub_CollateralLiquidated {
+  id: ID!
+  borrower: String!
+  repayToken: String!
+  collateralToken: String!
+  liquidator: String!
+  repayAmount: BigInt!
+  collateralSeized: BigInt!
+  timestamp: BigInt!
+}
+
+type LendingHub_LoanOpened {
+  id: ID!
+  user: String!
+  token: String!
+  principal: BigInt!
+  rateBps: BigInt!
+  timestamp: BigInt!
+}
+
+type LendingHub_LoanRepaid {
+  id: ID!
+  user: String!
+  token: String!
+  amount: BigInt!
+  remainingDebt: BigInt!
+  timestamp: BigInt!
+}
+
+type LendingHub_PoolDeposited {
+  id: ID!
+  user: String!
+  token: String!
+  amount: BigInt!
+  timestamp: BigInt!
+}
+
+type LendingHub_PoolWithdrawn {
+  id: ID!
+  user: String!
+  token: String!
+  amount: BigInt!
+  interest: BigInt!
+  totalOut: BigInt!
+  timestamp: BigInt!
+}
+
+type LendingHub_RewardGiven {
+  id: ID!
+  user: String!
+  token: String!
+  rewardAmount: BigInt!
+  timestamp: BigInt!
+}
+
